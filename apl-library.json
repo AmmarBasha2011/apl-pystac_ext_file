@@ -1,0 +1,20 @@
+{
+  "name": "pystac_ext_file",
+  "package": "pystac-ext-file",
+  "version": "1.0.0",
+  "title": "مكتبة pystac_ext_file — مكتبة pystac للغة APL للغة APL",
+  "description": "مكتبة pystac للغة APL. كلمات عربية للغة APL تلف حزمة pystac.",
+  "entry": "pystac_ext_file_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pystac-ext-file"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pystac_ext_file"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pystac_ext_file"
+}
